@@ -140,7 +140,7 @@ This produces all extension assets inside the `dist/` directory.
 
 ---
 
-## 🎯 How It Works
+## 🎯 How It Works!
 
 ### 1. Dual-Path Equation Detection
 ```mermaid
