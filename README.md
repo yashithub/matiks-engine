@@ -3,9 +3,8 @@
 [![Manifest V3](https://img.shields.io/badge/Chrome_Extension-Manifest_V3-4285F4?logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/mv3/intro/)
 [![React 19](https://img.shields.io/badge/React-19.3-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![Vite 8](https://img.shields.io/badge/Vite-8.3-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Vitest](https://img.shields.io/badge/Tests-65%20Passing-green?logo=vitest&logoColor=white)](https://vitest.dev/)
+[![Vitest](https://img.shields.io/badge/Tests-Vitest-blue?logo=vitest&logoColor=white)](https://vitest.dev/)
 [![100% Offline](https://img.shields.io/badge/Privacy-100%25_Offline_Local-brightgreen)](#privacy--compliance)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 An ultra-low-latency, 100% client-side Chrome Manifest V3 browser extension and developer engineering laboratory built for real-time arithmetic recognition, live speed-math practice, and OCR benchmarking.
 
@@ -101,8 +100,8 @@ matiks-companion/
 
 ### 1. Installation
 ```bash
-git clone https://github.com/your-username/matiks-companion.git
-cd matiks-companion
+git clone https://github.com/yashithub/matiks-engine.git
+cd matiks-engine
 npm install
 ```
 
@@ -178,4 +177,4 @@ To prevent game stylesheet bleed or React Native Web CSS class conflicts, the co
 
 ## 📄 License
 
-Distributed under the [MIT License](LICENSE).
+A separate license file has not yet been added to this repository.
